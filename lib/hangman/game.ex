@@ -70,7 +70,7 @@ defmodule Hangman.Game do
   The default value for `game_name` is provided by function `random_name/0`.
 
   Using function [`Hangman.Dictionary.random_word/0`][rw] of app
-  `:hangman_dictionary` to provide the default value for `word` would cause app
+  `:hangman_dictionary` to provide default value for `word` would cause app
   `:hangman_dictionary` to run on each client node as opposed to only on the
   engine node (see function [`Hangman.Engine.GameServer.init/1`][in] of app
   `:hangman_engine`.
