@@ -69,7 +69,7 @@ defmodule Hangman.Game do
   Creates a game struct from a `word` to be guessed and a `game_name`.
   The default value for `game_name` is provided by function `random_name/0`.
 
-  Using `Hangman.Dictionary.random_word/0` for the default `word` would cause
+  Using `Hangman.Dictionary.random_word/0` for the `word` default would cause
   `:hangman_dictionary` to run on every client node instead of just the engine
   node (see `Hangman.Engine.GameServer.init/1`).
 
